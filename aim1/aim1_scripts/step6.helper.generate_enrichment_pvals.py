@@ -1120,5 +1120,5 @@ top_lung_genes = df.sort_values(
 print(top_lung_genes[
     ["ensembl_id", "Lung", "Pancreas", "Liver",
      "Adipose_Subcutaneous", "Adipose_Visceral_Omentum"]
-].head(20))[[
+].head(20))
 
